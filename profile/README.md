@@ -1,3 +1,3 @@
 # Hi there 👋
 
-## Welcome to the Streets Innovation Exchange
+## Welcome to the GeoPlace Streets Innovation Exchange
